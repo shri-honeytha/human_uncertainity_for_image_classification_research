@@ -1,0 +1,17 @@
+# requirements.txt
+# =================
+# Python 3.9+  |  Install: pip install -r requirements.txt
+#
+# WHY EACH PACKAGE IS NEEDED:
+#   torch / torchvision — model definition, training, ImageNet weights
+#   numpy               — array math for metrics and data processing
+#   scipy               — entropy, pearsonr, spearmanr, gaussian_filter
+#   matplotlib          — all visualisations required by the spec
+#   requests            — automatic download of CIFAR-10 / CIFAR-10H
+
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+requests>=2.28.0
